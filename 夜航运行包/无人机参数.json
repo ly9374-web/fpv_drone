@@ -1,11 +1,11 @@
 {
-  "version": 10,
+  "version": 14,
   "soundEnabled": true,
-  "bgmTrack": "fieldOfFireflies",
+  "bgmTrack": "local-23267819ebe301f701c01121",
   "bgmMode": "shuffle",
-  "bgmVolume": 36,
-  "propVolume": 85,
-  "mapScale": 1,
+  "bgmVolume": 19,
+  "propVolume": 50,
+  "mapScale": 0.8,
   "params": {
     "camAngle": 28,
     "fov": 100,
@@ -33,13 +33,6 @@
   },
   "fpsLimit": 0,
   "quality": 1,
-  "qualityByMap": {
-    "bay": 0.7,
-    "neon-city": 1,
-    "summer": 1,
-    "autumn": 1,
-    "orchard": 1
-  },
   "time": 24,
   "invert": false
 }

@@ -18,8 +18,11 @@ AGENTS.md
 位置标记/
 录屏/
 *.mp4
-音乐/
+/音乐/
 霓虹夜城-试飞.html
+种子生成教学/
+campus-explore-preview.html
+campus-flight-preview.html
 .screenshots/
 .uploads/
 .trae-html-share-packages/
@@ -32,3 +35,5 @@ water-keeps 2/
 夜航运行包/技术方法论.html
 夜航运行包/.city-fpv-token-*.json
 夜航运行包/.nightflight-settings.json
+夜航运行包/参数版本.json
+夜航运行包/赛道/
